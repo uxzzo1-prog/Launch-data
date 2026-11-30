@@ -1,0 +1,34 @@
+{
+  "cdnLauncher": "http://192.168.1.5:8080/launcher/",
+  "cdnCache": "http://192.168.1.5:8080/cache/",
+  "cacheMode": [],
+  "rss": "",
+  "versionHash": "1",
+  "packageName": "com.yourname.mobile",
+  "projectName": "My Server",
+  "servers": [
+    {
+      "id": 1,
+      "show": true,
+      "version": "0.3.7",
+      "icon": "",
+      "events": [
+        { "title": "Welcome", "style": "blue" }
+      ],
+      "slot": 100,
+      "bonus": false,
+      "name": "My Server",
+      "description": "My first server",
+      "address": "192.168.1.5:7777",
+      "sampVersion": "0.3.7"
+    }
+  ],
+  "launcher": {
+    "appVersion": "0.0.16",
+    "name": "launcher.apk",
+    "hash": "",
+    "bytes": 0,
+    "size": "0 MB"
+  },
+  "filesContinue": []
+}
