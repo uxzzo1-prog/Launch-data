@@ -1,6 +1,6 @@
 {
-  "cdnLauncher": "http://127.0.0.1:7777/launcher/",
-  "cdnCache": "http://127.0.0.1:7777/cache/",
+  "cdnLauncher": "",
+  "cdnCache": "",
   "cacheMode": [],
   "rss": "",
   "versionHash": "1",
