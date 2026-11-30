@@ -19,7 +19,7 @@
       "bonus": false,
       "name": "My Server",
       "description": "My first server",
-      "address": "192.168.1.5:7777",
+      "address": "127.0.0.1:7777",
       "sampVersion": "0.3.7"
     }
   ],
